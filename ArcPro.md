@@ -1,5 +1,7 @@
 # List of ArcPro Tools
 
+Some are listed in more than one category
+
 ## Bid Info
 *  [[BidInfo]] - TODO
     * Automatically creates Bid Info from a project area - relies on the old Bid Info Template
@@ -19,6 +21,8 @@
     * Translates text to numeric rotation and adds image style
 *  [[FoPtoXls]]
     * Copies FoPs from a layer into an xslx
+*  [[ParseOASD]]
+    * Import and combine OASD json and xlsx into layer
 *  [[PIFExtentData]]
     * Generate PIF Extent Data from a shape
 *  [[RectangularBuffer]]
@@ -29,12 +33,16 @@
     * Joins Artifact Catalog to Units
 *  [[Unit2Gps]]
     * Creates a zipped shp of the points from a polygon
+*  [[UpdateArea]]
+    * Adds and fills Area_Ac and Area_Ha fields to a layer - gives a breakdown of methods where available
 
 ## Heritage
 *  [[AGOLExtraction]]
     * Download Images from Heritage Project 
 *  [[HeritageResults]]
     * Takes a Heritage Photo Layer with Report Nums and creates a Layout and Map with them
+*  [[GetLioParcels]]
+    * Download parcel geometry from [[lioapplications.lrc.gov.on.ca | https://www.lioapplications.lrc.gov.on.ca/MakeATopographicMap/index.html?viewer=Make_A_Topographic_Map.MATM&locale=en-US]]
 
 ## General
 *  ExtractPopupKML
