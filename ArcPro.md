@@ -1,39 +1,39 @@
 # List of ArcPro Tools
 
 ## Bid Info
-*  BidInfo - TODO
+*  [BidInfo] - TODO
     * Automatically creates Bid Info from a project area - relies on the old Bid Info Template
-*  DrawGrid
+*  [DrawGrid]
     * Creates lines in a Grid Layer, and polygons in a units layer
-*  GetLioParcels
+*  [GetLioParcels]
     * Download parcel geometry from [[lioapplications.lrc.gov.on.ca | https://www.lioapplications.lrc.gov.on.ca/MakeATopographicMap/index.html?viewer=Make_A_Topographic_Map.MATM&locale=en-US]]
-*  ParseOASD
+*  [ParseOASD]
     * Import and combine OASD json and xlsx into layer
-*  UpdateArea
+*  [UpdateArea]
     * Adds and fills Area_Ac and Area_Ha fields to a layer - gives a breakdown of methods where available
 
 ## Archaeology
-*  AddRasters
+*  [AddRasters]
     * Generates Prefield Maps
-*  AddRotation
+*  [AddRotation]
     * Translates text to numeric rotation and adds image style
-*  FoPtoXls
+*  [FoPtoXls]
     * Copies FoPs from a layer into an xslx
-*  PIFExtentData
+*  [PIFExtentData]
     * Generate PIF Extent Data from a shape
-*  RectangularBuffer
+*  [RectangularBuffer]
     * Create squares around points for intensification mapping - uses map rotation
-*  Stage2Results - Buggy
+*  [Stage2Results] - Buggy
     * Joins Artifact Catalog to Units 
-*  Stage3Results
+*  [Stage3Results] - Buggy
     * Joins Artifact Catalog to Units 
-*  Unit2Gps
+*  [Unit2Gps]
     * Creates a zipped shp of the points from a polygon
 
 ## Heritage
-*  AGOLExtraction
+*  [AGOLExtraction]
     * Download Images from Heritage Project 
-*  HeritageResults
+*  [HeritageResults]
     * Takes a Heritage Photo Layer with Report Nums and creates a Layout and Map with them
 
 ## General
