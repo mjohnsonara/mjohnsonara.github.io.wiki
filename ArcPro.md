@@ -4,7 +4,7 @@ Some are listed in more than one category
 
 ## Bid Info
 *  [[BidInfo]] - TODO
-    * Automatically creates Bid Info from a project area - relies on the old Bid Info Template
+    * Automatically creates _Bid Information.docx_ from a project area - relies on the old Bid Info Template
 *  [[DrawGrid]]
     * Creates lines in a Grid Layer, and polygons in a units layer
 *  [[GetLioParcels]]
