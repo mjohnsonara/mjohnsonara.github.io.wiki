@@ -1,6 +1,6 @@
 Welcome to the mjohnsonara.github wiki!
 
-This is a guide to the contents of [[https://github.com/mjohnsonara/ArcMap_Scripts]] which contains useful bits of code that I have created to help with work at ARA, some are for reference, others can be run. There are four root-level directories:
+This is a guide to the contents of [[https://github.com/mjohnsonara/ArcMap_Scripts]] which contains useful bits of code that Michael J has created to help with work at ARA, some are for reference, others can be run. There are four root-level directories:
 
 * ArcadeExpressions
   * These are expressions that can be used for dynamic labels in AGOL
