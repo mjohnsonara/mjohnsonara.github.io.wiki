@@ -24,6 +24,8 @@
 *  [[RectangularBuffer]]
     * Create squares around points for intensification mapping - uses map rotation
 *  [[Stage2Results]] - Buggy
+    * Joins Artifact Catalog to PTPs and Test Units
+*  [[Stage3Results]] - Buggy
     * Joins Artifact Catalog to Units
 *  [[Unit2Gps]]
     * Creates a zipped shp of the points from a polygon
