@@ -45,16 +45,16 @@ Some are listed in more than one category
     * Download parcel geometry from [[lioapplications.lrc.gov.on.ca | https://www.lioapplications.lrc.gov.on.ca/MakeATopographicMap/index.html?viewer=Make_A_Topographic_Map.MATM&locale=en-US]]
 
 ## General
+*  [[ExportMaps]]
+    * Export multiple maps based on a string search
+*  [[ExportRadio]]
+    * Export multiple versions of a map based on bookmarks and a radio layer
 *  ExtractPopupKML
     * converts Popup kml tables into fields
 *  MapRepeater - Not a tool
     * Functions that can create batches of prefield maps. (Developed and used for City of Brampton - Update to Municipal Register)
 *  ParseJson
     * Generalised tool for parsing JSON points to layers
-*  [[ExportMaps]]
-    * Export multiple maps based on a string search
-*  [[ExportRadio]]
-    * Export multiple versions of a map based on bookmarks and a radio layer
 
 ## Work in Progress
 *  AGOLDownload - TODO
