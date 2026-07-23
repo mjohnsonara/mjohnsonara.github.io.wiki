@@ -51,9 +51,9 @@ Some are listed in more than one category
     * Functions that can create batches of prefield maps. (Developed and used for City of Brampton - Update to Municipal Register)
 *  ParseJson
     * Generalised tool for parsing JSON points to layers
-*  ExportMaps
+*  [[ExportMaps]]
     * Export multiple maps based on a string search
-*  ExportRadio
+*  [[ExportRadio]]
     * Export multiple versions of a map based on bookmarks and a radio layer
 
 ## Work in Progress
